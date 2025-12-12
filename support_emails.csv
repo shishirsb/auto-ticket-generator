@@ -1,0 +1,122 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,App Crash Report,"Hi Support, 
+
+The app keeps crashing whenever I try to upload a large image. 
+Device: Samsung Galaxy S23 
+OS: Android 14 
+App Version: 3.1.0 
+
+Steps to reproduce:
+1. Open the app
+2. Go to 'Upload'
+3. Select a file over 5MB
+4. App crashes immediately
+
+Please investigate. 
+
+Thanks,
+David",david.m@outlook.com,2025-10-10 09:12:45,High
+E002,Feature Request: Dark Mode,"Hello Team, 
+
+It would be great to have a dark mode option for late-night use. The white background strains the eyes. 
+
+Otherwise, awesome app!
+
+Cheers,
+Maria",maria.design@gmail.com,2025-10-09 21:33:02,Medium
+E003,Login Issue,"Hi there, 
+
+I'm unable to log into my account after the recent update. I get an 'Invalid token' error even though my credentials are correct. 
+
+Device: iPhone 14 Pro 
+iOS: 18.0.1 
+
+Can you help?
+
+Regards,
+Ben",ben.h@icloud.com,2025-10-07 14:08:56,High
+E004,Suggestion for Improvement,"Hey Devs, 
+
+The app works great, but could you add an option to export reports as PDFs? Would really help with work presentations. 
+
+Thanks for listening,
+Charlie",charlie_92@gmail.com,2025-10-11 17:22:10,Low
+E005,Data Loss Problem,"Dear Support Team, 
+
+After syncing this morning, several of my saved tasks disappeared. This has happened twice in a week. 
+
+Device: Pixel 8 
+OS: Android 14 
+App Version: 3.0.9 
+
+Please advise how to recover lost data.
+
+Sincerely,
+Erika",erika.lane@company.com,2025-10-06 08:41:27,High
+E006,Account Recovery,"Good morning, 
+
+I lost access to my old account because I changed my email. Is there any way to transfer my data to the new one?
+
+Best,
+Tom",tom_94@yahoo.com,2025-10-12 10:05:18,
+E007,Payment Not Processed,"Hi, 
+
+I paid for a 1-year subscription but the premium features are still locked. Payment ID: 8473-ACX-221. 
+
+Please resolve this issue ASAP.
+
+Thanks,
+Samantha",samantha.p@gmail.com,2025-10-13 11:45:00,High
+E008,Feature Request: Multi-User Access,"Hi Team, 
+
+Would love a feature to allow multiple users to share one project with permissions. 
+
+This would make collaboration much easier for our team.
+
+Warm regards,
+Lena",lena.office@company.org,2025-10-15 15:27:42,Medium
+E009,Bug: Notifications Not Working,"Hey Support, 
+
+I’m not receiving any notifications despite having them enabled in settings. 
+
+Device: iPhone 13 
+iOS: 18.0 
+App Version: 3.1.1 
+
+Can you look into this?
+
+Thanks,
+Jake",jake.t@icloud.com,2025-10-14 08:19:35,Medium
+E010,Unsubscribe Request,"Please remove my email from your newsletter list. 
+
+Thanks.",roberta.klein@gmail.com,2025-10-09 19:03:59,Low
+E011,Login Problem,"Hello, 
+
+Every time I try to reset my password, the reset link says it has expired. Happened multiple times today.
+
+Could you reset it manually?
+
+Thank you,
+Noah",noah_w@protonmail.com,2025-10-08 13:27:41,High
+E012,Feedback on New Update,"Hey there! 
+
+The new update looks great, but it feels slower than before. Any performance fixes coming soon?
+
+– Jess",jess.r@gmail.com,2025-10-17 10:50:23,
+E013,App Crash Report,"Hello Support, 
+
+The app crashes when trying to open shared links from other users.
+
+Device: iPhone 12 
+iOS: 17.6 
+App Version: 3.0.9 
+
+Thanks,
+Arthur",arthur@techmail.com,2025-10-05 07:32:54,High
+E014,Feature Suggestion: Calendar Sync,"Dear Dev Team, 
+
+Could you integrate calendar sync with Google Calendar? It would streamline scheduling.
+
+Appreciate your consideration,
+Emily",emily.r@workspace.com,2025-10-18 09:56:40,Medium
+E015,General Inquiry,"Hi, just wondering when the new version will be available for Android users?",peter99@gmail.com,2025-10-16 12:15:18,Low

@@ -1,0 +1,26 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,Google Play,1,App crashes when I try to upload a photo. Please fix this ASAP!,techlover92,2025-10-10,3.1.0
+R002,App Store,2,Can't login since the latest update. Keeps saying 'network error'.,applefan23,2025-10-08,3.0.5
+R003,Google Play,5,Amazing app! Helps me stay organized every single day.,sunnydayz,2025-10-12,3.1.0
+R004,App Store,3,Would love to see a dark mode option in the next release.,lisa_m,2025-10-09,2.9.8
+R005,Google Play,1,Data sync not working between my phone and tablet anymore.,alex_dev,2025-10-06,3.0.9
+R006,App Store,4,Please add widget support to quickly check my stats.,mattyb,2025-10-11,3.1.1
+R007,Google Play,5,Love the new feature that tracks my progress! Great job.,sarahh,2025-10-13,3.1.0
+R008,App Store,2,App is slow and freezes when switching tabs.,johnnyQ,2025-10-07,3.0.5
+R009,Google Play,4,Would be great if we could export data to Google Sheets.,datawiz,2025-10-14,3.1.2
+R010,App Store,5,Works perfectly! Haven’t had any issues at all.,happycustomer,2025-10-15,3.1.1
+R011,Google Play,3,Please add multi-language support. It’s a bit limited now.,translator101,2025-10-13,3.1.0
+R012,App Store,1,Too expensive for what it offers. Subscription model is unfair.,budgetbuddy,2025-10-10,3.0.6
+R013,Google Play,4,Really solid app overall. Would love custom themes.,nate_j,2025-10-16,3.1.2
+R014,App Store,5,Excellent performance after the last update. Thank you!,reviewqueen,2025-10-18,3.1.3
+R015,Google Play,1,Poor customer service. No response after multiple emails.,markz88,2025-10-09,3.0.8
+R016,App Store,5,Love how smooth it runs now. Best productivity app ever!,efficiencyfan,2025-10-19,3.1.3
+R017,Google Play,2,Still getting constant notifications even when disabled.,sleepyowl,2025-10-12,3.1.1
+R018,App Store,1,App crashes when I open settings. Please fix soon.,beta_tester,2025-10-11,3.0.9
+R019,Google Play,5,Fantastic updates lately — really appreciate the new dashboard.,devfan,2025-10-17,3.1.2
+R020,App Store,1,💰💰 Get free gift cards here 👉 bit.ly/freestuff,spam_account_22,2025-10-08,3.0.4
+R021,Google Play,1,asdasd123!!! $$$$$ visit my profile for free downloads,random_promo,2025-10-09,3.0.8
+R022,App Store,3,Would love offline mode for when I’m traveling.,globetrotter,2025-10-14,3.1.0
+R023,Google Play,4,Nice updates! Please add backup option to cloud.,kumar_dev,2025-10-15,3.1.2
+R024,App Store,2,Still buggy. App freezes every time I add a new task.,marissak,2025-10-16,3.1.1
+R025,Google Play,5,Amazing UI improvements! Love the new animations.,creativegal,2025-10-18,3.1.3
